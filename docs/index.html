@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlainMind — 100% Offline Native Markdown Mind Map</title>
+    <style>
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --border: #e2e8f0;
+        --accent: #2563eb;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 48px 24px 64px;
+      }
+      .hero {
+        text-align: center;
+        padding: 40px 24px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+      }
+      .badge {
+        display: inline-block;
+        padding: 4px 12px;
+        border-radius: 999px;
+        background: rgba(37, 99, 235, 0.1);
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 14px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 38px;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        max-width: 640px;
+        margin: 0 auto 24px;
+        color: var(--muted);
+        font-size: 16px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 16px;
+        margin-top: 28px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 20px;
+      }
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+      .card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      pre {
+        background: #0f172a;
+        color: #e2e8f0;
+        padding: 16px;
+        border-radius: 10px;
+        overflow-x: auto;
+        font-size: 13px;
+      }
+      footer {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <section class="hero">
+        <div class="badge">100% Offline · Native .md · Free HD Export, No Watermark</div>
+        <h1>PlainMind v1.0</h1>
+        <p class="subtitle">
+          A lightweight, local-first Markdown mind mapping desktop app &amp; CLI for Windows.
+          Bidirectional Markdown sync, XMind / FreeMind / OPML support, and true vector PDF export.
+        </p>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h3>Native Markdown Sync</h3>
+          <p>Edit Markdown or drag/edit nodes directly on the canvas. Frontmatter, notes, code blocks, and structure stay intact.</p>
+        </div>
+        <div class="card">
+          <h3>Multi-Format Interop</h3>
+          <p>Read and write <code>.md</code>, <code>.xmind</code> (XMind 8 &amp; 2024+), <code>.mm</code> (FreeMind / Freeplane), and <code>.opml</code>.</p>
+        </div>
+        <div class="card">
+          <h3>True Vector PDF &amp; HD PNG</h3>
+          <p>Export crisp SVG, 2x PNG, and vector PDF with automatic system font subsetting — zero watermarks.</p>
+        </div>
+      </section>
+
+      <section style="margin-top: 28px;">
+        <h2>CLI &amp; Live Reload</h2>
+        <pre><code># Launch GUI with live file-watching reload
+plainmind.exe mindmap.md
+
+# Convert between .md, .xmind, .mm, and .opml
+plainmind-cli.exe convert input.xmind -o output.md
+
+# Render mind map to SVG, PNG, or vector PDF
+plainmind-cli.exe export mindmap.md -o out.pdf --layout mindmap --theme ocean</code></pre>
+      </section>
+
+      <footer>
+        Copyright &copy; 2026 JinZE. All Rights Reserved. Proprietary software — not open source; commercial use and free redistribution are prohibited.
+        <br />
+        <a href="./privacy.html">Privacy Policy</a> &middot;
+        Website: <a href="https://jinzema.github.io/PlainMind/">jinzema.github.io/PlainMind</a> &middot;
+        GitHub: <a href="https://github.com/jinzema/PlainMind">github.com/jinzema/PlainMind</a> &middot;
+        LinkedIn: <a href="https://www.linkedin.com/in/majinze">linkedin.com/in/majinze</a>
+      </footer>
+    </div>
+  </body>
+</html>
